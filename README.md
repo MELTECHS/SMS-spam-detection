@@ -2,7 +2,7 @@
 
 An intelligent application that classifies SMS text messages as **spam** or **ham** (legitimate) using Natural Language Processing and Machine Learning, with a Streamlit web interface.
 
-**Live app:** _add your Streamlit link here after deployment_
+**Live app:** https://sms-spam-detector-pshzquq6vhegtru5sapxpz.streamlit.app/
 
 ## Project Overview
 The system cleans raw text messages, converts them into numerical features with TF-IDF, and trains three classifiers (Naive Bayes, Logistic Regression and SVM). The best model, chosen by F1-score, is used by a Streamlit app where users can type a message and get an instant classification.
