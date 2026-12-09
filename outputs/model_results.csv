@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Naive Bayes,0.9874,0.9609,0.9389,0.9498
+Logistic Regression,0.9807,0.9111,0.9389,0.9248
+SVM,0.9865,0.9466,0.9466,0.9466
